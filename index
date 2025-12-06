@@ -130,6 +130,10 @@
     <script>
         // --- DATASET ---
         const defaultData = [
+{ en: "feeding", vi: "cho ăn", ipa: "/ˈfiːdɪŋ/" },
+{ en: "nursing", vi: "chăm sóc (mẹ/bé)", ipa: "/ˈnɜːrsɪŋ/" },
+{ en: "breastfeeding", vi: "cho bú mẹ", ipa: "/ˈbrɛstˌfiːdɪŋ/" },
+{ en: "wait", vi: "đợi", ipa: "/weɪt/" },
 { en: "listen", vi: "nghe", ipa: "/ˈlɪsən/" },
 { en: "look", vi: "nhìn", ipa: "/lʊk/" },
 { en: "watch", vi: "xem", ipa: "/wɑːtʃ/" },
@@ -455,7 +459,7 @@
 
                     // Gộp dữ liệu (Bỏ qua từ trùng)
                     let countAdded = 0;
-                    importedData.forEach(newCard => {
+                    importedData.forEach(newCard => {	
                         const exists = currentData.some(c => c.en.toLowerCase() === newCard.en.toLowerCase());
                         if (!exists) {
                             currentData.unshift(newCard); // Thêm từ mới lên đầu
